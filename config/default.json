@@ -1,0 +1,42 @@
+{
+  "simulation": {
+    "num_cells": 3,
+    "num_users": 30,
+    "simulation_duration": 60.0,
+    "time_step": 1.0,
+    "random_seed": 42
+  },
+  "network": {
+    "cell_coverage_radius": 1000.0,
+    "frequency_band": 3.5,
+    "total_bandwidth": 100.0,
+    "noise_figure": 5.0
+  },
+  "users": {
+    "mobility_patterns": {
+      "stationary": 0.4,
+      "walking": 0.4,
+      "driving": 0.2
+    },
+    "traffic_distribution": {
+      "video": 0.3,
+      "gaming": 0.2,
+      "voice": 0.2,
+      "browsing": 0.3
+    }
+  },
+  "ai": {
+    "training_episodes": 20,
+    "learning_rate": 0.1,
+    "discount_factor": 0.9,
+    "exploration_rate": 1.0,
+    "min_exploration_rate": 0.01,
+    "exploration_decay": 0.995
+  },
+  "output": {
+    "directory": "results",
+    "save_plots": true,
+    "save_metrics": true,
+    "log_level": "INFO"
+  }
+}
